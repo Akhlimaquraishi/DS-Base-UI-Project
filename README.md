@@ -323,22 +323,14 @@ The design system health check in `.claude/skills/ds-inspection/` is the
 <https://github.com/bradfrost/skills>, bundled here under the MIT licence so
 that it runs with no setup. See
 [`.claude/skills/ds-inspection/ATTRIBUTION.md`](.claude/skills/ds-inspection/ATTRIBUTION.md).
-## My Learning & Contribution
 
-This repository is maintained as a learning and reference project based on the original SafeRide UI/UX case study.
+## Original Project & Attribution
 
-Through this project, I explored:
-- UX research and user personas
-- User flows and wireframing
-- Visual design and prototyping
-- Accessibility principles
-- Design documentation and developer handoff
+This repository is a learning/reference copy of **DS Base UI** by [Christine Vallaure](https://github.com/christinevall/ds-base-ui).
 
-I am using this project to strengthen my UI/UX design skills and understand the complete product design process.
+- Original repository: https://github.com/christinevall/ds-base-ui
+- Original creator: Christine Vallaure
+- The original MIT license is retained in this repository. Its copyright and license notice must remain with the project.
+- The `ds-inspection` skill also credits Brad Frost in the original project documentation; that attribution is retained.
 
-## Original Project & Credits
-
-Original Repository: https://github.com/saadmiraj/SafeRide-UX-UI-Internship
-
-All original project materials and team contributions belong to their respective creators.
-
+This repository is not an independently created design system. Any personal modifications should be documented separately and clearly identified.
